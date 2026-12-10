@@ -40,4 +40,4 @@ Notebook Kaggle'da **GPU T4 x2** ve internet açık şekilde, Dogs vs Cats yarı
 - Modelin Streamlit veya Gradio ile web arayüzü üzerinden sunulması.
 
 # Linkler
-İlk sürüm: https://www.kaggle.com/code/erayogunozdemir/dogs-vs-cats
+Kaggle notebook: https://www.kaggle.com/code/erayognzdemir/dogs-vs-cats-improved
